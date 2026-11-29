@@ -91,36 +91,38 @@ proxy-groups:
   - name: Ключики ;3
     type: select
     proxies:
-      - Польша
       - Россия из-за рубежа
-      - Финляндия-NEW
-      - Финляндия
-      - Основной — Швеция
-      - Авто до 10 Гбит/с
       - Эстония
-      - Белый список 30b
-      - Белый список 7b
-      - Эстония 2
-      - Нидерланды
-      - Основной — Германия
-      - Литва 2
-      - Польша 2
-      - Белый список 30a
       - Швеция
-      - Основной — Финляндия
-      - Белый список 6b
-      - Основной — Польша
-      - Белый список 5b
-      - Белый список 12a
-      - Белый список 5a
-      - 'LTE Россия #2 · ×0.5'
+      - Россия — Selectel
+      - Эстония 2
+      - Польша
+      - Нидерланды
+      - Россия
+      - Финляндия
       - Белый список 7a
-      - Белый список 6a
-      - Белый список 10a
+      - Белый список 7b
+      - Польша 2
+      - Литва 2
       - Белый список 21a
       - Белый список 21b
       - Белый список 23a
       - Белый список 23b
+      - Белый список 6b
+      - Белый список 12a
+      - Белый список 6a
+      - Белый список 5b
+      - Белый список 5a
+      - Финляндия-NEW
+      - Основной — Швеция
+      - Авто до 10 Гбит/с
+      - Белый список 30b
+      - Основной — Германия
+      - Белый список 30a
+      - Основной — Финляндия
+      - Основной — Польша
+      - 'LTE Россия #2 · ×0.5'
+      - Белый список 10a
       - Белый список 24a
       - Белый список 24b
       - Белый список 31a
@@ -183,7 +185,7 @@ proxy-groups:
       - Япония
       - Турция
       - Армения
-      - Россия
+      - Россия 2
       - Антарктида
       - Исландия
       - Виргинские острова
@@ -286,19 +288,6 @@ rules:
   - RULE-SET,whitelist-domains,DIRECT
   - MATCH,Ключики ;3
 proxies:
-  - name: Польша
-    type: vless
-    server: 176.109.104.71
-    port: 35443
-    client-fingerprint: firefox
-    network: tcp
-    reality-opts:
-      public-key: H0eM9lnjHO9QitbNp4VkTwEUxU2DkVh8_HHZyv-KlFI
-      short-id: 85805fc083a72e
-    servername: lv.filezix.com
-    tls: true
-    udp: true
-    uuid: 9afb299b-c553-4013-b506-dc215c130b15
   - name: Россия из-за рубежа
     type: vless
     server: 194.87.159.185
@@ -310,60 +299,6 @@ proxies:
       public-key: d3Wr4tJiBTG0ldy0p5qz9Gea40_8aub9Iv1oXNAHCC8
       short-id: b9771653a69bd375
     servername: ads.x5.ru
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: Финляндия-NEW
-    type: vless
-    server: fin.menzyla.ru
-    port: 443
-    client-fingerprint: firefox
-    network: tcp
-    reality-opts:
-      public-key: NSKObET3tUyOY0YOZAnniNl3jWonywAmKVsqlJmUpxM
-      short-id: '97'
-    servername: filezix.com
-    tls: true
-    udp: true
-    uuid: f9d6050d-03d8-4963-95a2-16e9ce4baf67
-  - name: Финляндия
-    type: vless
-    server: 95.174.95.10
-    port: 443
-    client-fingerprint: firefox
-    network: tcp
-    reality-opts:
-      public-key: DUb4G2CI_DDFY_5yh4fEB9AGG2ot7VMjIShFPFs5fHY
-      short-id: 1d32a72a68cea903
-    servername: send.filezix.com
-    tls: true
-    udp: true
-    uuid: 07de69b1-858a-473d-8a8b-c49d1deb45d8
-  - name: Основной — Швеция
-    type: vless
-    server: contact.carmenlounge.space
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: 1fy8OLxI7DBYgkbzO0-P8SqvBkqmLgWpDSoQThaw61c
-      short-id: 31e82484d31c3459
-    servername: contact.carmenlounge.space
-    tls: true
-    udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
-  - name: Авто до 10 Гбит/с
-    type: vless
-    server: de.delivery-4f1c.com
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: z_Rn0Vvq1GB39RhN6v7DhdtD-kS0XZa_je0h-no_hWs
-      short-id: 59eee550a1014198
-    servername: de.delivery-4f1c.com
     tls: true
     udp: true
     uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
@@ -382,18 +317,116 @@ proxies:
     uuid: b6bf3ab7-00ae-40d9-9eeb-9e4bfdafb63b
     xhttp-opts:
       mode: auto
-      path: /
-  - name: Белый список 30b
+  - name: Швеция
     type: vless
-    server: 168.113.141.114
+    server: sweden2.banovano.space
+    port: 2053
+    client-fingerprint: firefox
+    network: grpc
+    reality-opts:
+      public-key: 4qCmUMt8-QSjV5P960vZuDcqG_yeajQlsZElXeCJQgI
+      short-id: c8
+    servername: sweden2.banovano.space
+    tls: true
+    udp: true
+    uuid: 22096b73-2638-467d-bc4d-452e832dda5b
+  - name: Россия — Selectel
+    type: vless
+    server: 45.130.9.207
+    port: 443
+    client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: R2dYUwxdDda247eYUAHyG65YuZOMYPlRrS2O5CLDT0I
+      short-id: 4b39fa3028b0bed8
+    servername: dzen.ru
+    tls: true
+    udp: true
+    uuid: 9d2dd458-60a4-41f6-bf21-f43f7149fcf1
+  - name: Эстония 2
+    type: vless
+    server: sweden2.banovano.space
     port: 8443
+    client-fingerprint: firefox
+    network: xhttp
+    reality-opts:
+      public-key: CkyAD7zQ0SndkQ4tXkYBEEhetiAwssk3eXWJKQ2ZnkU
+      short-id: 84dc7973
+    servername: sweden2.banovano.space
+    tls: true
+    udp: true
+    uuid: b6bf3ab7-00ae-40d9-9eeb-9e4bfdafb63b
+    xhttp-opts:
+      mode: auto
+      path: /
+  - name: Польша
+    type: vless
+    server: poland3.banovano.space
+    port: 9443
     client-fingerprint: firefox
     flow: xtls-rprx-vision
     network: tcp
     reality-opts:
-      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
-      short-id: 7755e972daf8eec8
-    servername: max.ru
+      public-key: SqmP5dBWuifwFDus3lGcmmukfBCnteYmne45RhxLaHQ
+      short-id: f9
+    servername: poland3.banovano.space
+    tls: true
+    udp: true
+    uuid: 29f2c925-b79d-4697-8ca5-189473bf40c6
+  - name: Нидерланды
+    type: vless
+    server: nl.shard-2b7c.com
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: X7y7GGY_pGPtTwr-9k0OKZBuE_n5MVeFkNXou7TQ_DY
+      short-id: 41b42908df0833a6
+    servername: nl.shard-2b7c.com
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: Россия
+    type: vless
+    server: 89.169.138.59
+    port: 443
+    client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: R2dYUwxdDda247eYUAHyG65YuZOMYPlRrS2O5CLDT0I
+      short-id: 4b39fa3028b0bed8
+    servername: dzen.ru
+    tls: true
+    udp: true
+    uuid: 9d2dd458-60a4-41f6-bf21-f43f7149fcf1
+  - name: Финляндия
+    type: vless
+    server: 95.174.95.10
+    port: 443
+    client-fingerprint: firefox
+    network: tcp
+    reality-opts:
+      public-key: DUb4G2CI_DDFY_5yh4fEB9AGG2ot7VMjIShFPFs5fHY
+      short-id: 1d32a72a68cea903
+    servername: send.filezix.com
+    tls: true
+    udp: true
+    uuid: 07de69b1-858a-473d-8a8b-c49d1deb45d8
+  - name: Белый список 7a
+    type: vless
+    server: 188.225.42.42
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: i0.photo.2gis.com
     tls: true
     udp: true
     uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
@@ -412,49 +445,19 @@ proxies:
     tls: true
     udp: true
     uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
-  - name: Эстония 2
+  - name: Польша 2
     type: vless
-    server: sweden2.banovano.space
-    port: 8443
+    server: 176.109.104.71
+    port: 35443
     client-fingerprint: firefox
-    network: xhttp
-    reality-opts:
-      public-key: CkyAD7zQ0SndkQ4tXkYBEEhetiAwssk3eXWJKQ2ZnkU
-      short-id: 84dc7973
-    servername: sweden2.banovano.space
-    tls: true
-    udp: true
-    uuid: b6bf3ab7-00ae-40d9-9eeb-9e4bfdafb63b
-    xhttp-opts:
-      mode: auto
-  - name: Нидерланды
-    type: vless
-    server: nl.shard-2b7c.com
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
     network: tcp
     reality-opts:
-      public-key: X7y7GGY_pGPtTwr-9k0OKZBuE_n5MVeFkNXou7TQ_DY
-      short-id: 41b42908df0833a6
-    servername: nl.shard-2b7c.com
+      public-key: H0eM9lnjHO9QitbNp4VkTwEUxU2DkVh8_HHZyv-KlFI
+      short-id: 85805fc083a72e
+    servername: lv.filezix.com
     tls: true
     udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: Основной — Германия
-    type: vless
-    server: edu.leadmedia.space
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: V_ElVis-FRUV_VVfc3OARl7GAJk83zBEPpw03FfPN3Q
-      short-id: 6c02cf6b4c948424
-    servername: edu.leadmedia.space
-    tls: true
-    udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
+    uuid: 9afb299b-c553-4013-b506-dc215c130b15
   - name: Литва 2
     type: vless
     server: li-n249.greenzone12.com
@@ -483,196 +486,6 @@ proxies:
         hMaxRequestTimes: 0
         hMaxReusableSecs: 1800-3000
         maxConnections: 2
-  - name: Польша 2
-    type: vless
-    server: poland3.banovano.space
-    port: 9443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: SqmP5dBWuifwFDus3lGcmmukfBCnteYmne45RhxLaHQ
-      short-id: f9
-    servername: poland3.banovano.space
-    tls: true
-    udp: true
-    uuid: 29f2c925-b79d-4697-8ca5-189473bf40c6
-  - name: Белый список 30a
-    type: vless
-    server: 168.113.141.114
-    port: 8443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
-      short-id: 7755e972daf8eec8
-    servername: i0.photo.2gis.com
-    tls: true
-    udp: true
-    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
-  - name: Швеция
-    type: vless
-    server: sweden2.banovano.space
-    port: 2053
-    client-fingerprint: firefox
-    network: grpc
-    reality-opts:
-      public-key: 4qCmUMt8-QSjV5P960vZuDcqG_yeajQlsZElXeCJQgI
-      short-id: c8
-    servername: sweden2.banovano.space
-    tls: true
-    udp: true
-    uuid: 22096b73-2638-467d-bc4d-452e832dda5b
-  - name: Основной — Финляндия
-    type: vless
-    server: help.leadsyn.space
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: hz7u6R_75Gk7lB3O5Nmg51h6AdJWDv8ddHiiyJaqhAY
-      short-id: b96826d35d569313
-    servername: help.leadsyn.space
-    tls: true
-    udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
-  - name: Белый список 6b
-    type: vless
-    server: 188.225.39.10
-    port: 8443
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: grpc
-    network: grpc
-    reality-opts:
-      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
-      short-id: 16ee3a5f0387c553
-    servername: max.ru
-    tls: true
-    udp: true
-    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
-  - name: Основной — Польша
-    type: vless
-    server: guide.leadns.org
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: fl-1TlVHZCtS4EyeLo9c7rckBhjDPESZJMYQaF_nIiE
-      short-id: 39b669871ccf7b18
-    servername: guide.leadns.org
-    tls: true
-    udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
-  - name: Белый список 5b
-    type: vless
-    server: 188.225.75.136
-    port: 8443
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: grpc
-    network: grpc
-    reality-opts:
-      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
-      short-id: 16ee3a5f0387c553
-    servername: max.ru
-    tls: true
-    udp: true
-    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
-  - name: Белый список 12a
-    type: vless
-    server: b423tanz.edgecdn.pro
-    port: 443
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    servername: news.cs-on.ru
-    tls: true
-    udp: true
-    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
-    ws-opts:
-      headers:
-        Host: locationfree.icu
-      path: /client/metrics/d37e48b669aa/
-  - name: Белый список 5a
-    type: vless
-    server: 188.225.75.136
-    port: 8443
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: grpc
-    network: grpc
-    reality-opts:
-      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
-      short-id: 16ee3a5f0387c553
-    servername: i0.photo.2gis.com
-    tls: true
-    udp: true
-    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
-  - name: 'LTE Россия #2 · ×0.5'
-    type: vless
-    server: 46.8.210.157
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: BKLsWEbA6ggKsUB8PA3As5DbE512Ik0ewlg7Rfvh9ng
-      short-id: 4bd20811cc0e5573
-    servername: cdn124.storage-f4a1.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: Белый список 7a
-    type: vless
-    server: 188.225.42.42
-    port: 8443
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: grpc
-    network: grpc
-    reality-opts:
-      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
-      short-id: 16ee3a5f0387c553
-    servername: i0.photo.2gis.com
-    tls: true
-    udp: true
-    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
-  - name: Белый список 6a
-    type: vless
-    server: 188.225.39.10
-    port: 8443
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: grpc
-    network: grpc
-    reality-opts:
-      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
-      short-id: 16ee3a5f0387c553
-    servername: i0.photo.2gis.com
-    tls: true
-    udp: true
-    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
-  - name: Белый список 10a
-    type: vless
-    server: tochkacdn.top
-    port: 443
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    servername: api.bioton-trade.ru
-    tls: true
-    udp: true
-    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
-    ws-opts:
-      headers:
-        Host: tochkacdn.top
-      path: /service/collect/6b25cc95808a/
   - name: Белый список 21a
     type: vless
     server: 5.188.114.226
@@ -733,6 +546,223 @@ proxies:
     tls: true
     udp: true
     uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 6b
+    type: vless
+    server: 188.225.39.10
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 12a
+    type: vless
+    server: b423tanz.edgecdn.pro
+    port: 443
+    alpn:
+      - http/1.1
+    client-fingerprint: chrome
+    network: ws
+    servername: news.cs-on.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+    ws-opts:
+      headers:
+        Host: locationfree.icu
+      path: /client/metrics/d37e48b669aa/
+  - name: Белый список 6a
+    type: vless
+    server: 188.225.39.10
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 5b
+    type: vless
+    server: 188.225.75.136
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 5a
+    type: vless
+    server: 188.225.75.136
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Финляндия-NEW
+    type: vless
+    server: fin.menzyla.ru
+    port: 443
+    client-fingerprint: firefox
+    network: tcp
+    reality-opts:
+      public-key: NSKObET3tUyOY0YOZAnniNl3jWonywAmKVsqlJmUpxM
+      short-id: '97'
+    servername: filezix.com
+    tls: true
+    udp: true
+    uuid: f9d6050d-03d8-4963-95a2-16e9ce4baf67
+  - name: Основной — Швеция
+    type: vless
+    server: contact.carmenlounge.space
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: 1fy8OLxI7DBYgkbzO0-P8SqvBkqmLgWpDSoQThaw61c
+      short-id: 31e82484d31c3459
+    servername: contact.carmenlounge.space
+    tls: true
+    udp: true
+    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
+  - name: Авто до 10 Гбит/с
+    type: vless
+    server: de.delivery-4f1c.com
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: z_Rn0Vvq1GB39RhN6v7DhdtD-kS0XZa_je0h-no_hWs
+      short-id: 59eee550a1014198
+    servername: de.delivery-4f1c.com
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: Белый список 30b
+    type: vless
+    server: 168.113.141.114
+    port: 8443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Основной — Германия
+    type: vless
+    server: edu.leadmedia.space
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: V_ElVis-FRUV_VVfc3OARl7GAJk83zBEPpw03FfPN3Q
+      short-id: 6c02cf6b4c948424
+    servername: edu.leadmedia.space
+    tls: true
+    udp: true
+    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
+  - name: Белый список 30a
+    type: vless
+    server: 168.113.141.114
+    port: 8443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Основной — Финляндия
+    type: vless
+    server: help.leadsyn.space
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hz7u6R_75Gk7lB3O5Nmg51h6AdJWDv8ddHiiyJaqhAY
+      short-id: b96826d35d569313
+    servername: help.leadsyn.space
+    tls: true
+    udp: true
+    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
+  - name: Основной — Польша
+    type: vless
+    server: guide.leadns.org
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: fl-1TlVHZCtS4EyeLo9c7rckBhjDPESZJMYQaF_nIiE
+      short-id: 39b669871ccf7b18
+    servername: guide.leadns.org
+    tls: true
+    udp: true
+    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
+  - name: 'LTE Россия #2 · ×0.5'
+    type: vless
+    server: 46.8.210.157
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: BKLsWEbA6ggKsUB8PA3As5DbE512Ik0ewlg7Rfvh9ng
+      short-id: 4bd20811cc0e5573
+    servername: cdn124.storage-f4a1.com
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: Белый список 10a
+    type: vless
+    server: tochkacdn.top
+    port: 443
+    alpn:
+      - http/1.1
+    client-fingerprint: chrome
+    network: ws
+    servername: api.bioton-trade.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+    ws-opts:
+      headers:
+        Host: tochkacdn.top
+      path: /service/collect/6b25cc95808a/
   - name: Белый список 24a
     type: vless
     server: 31.129.42.97
@@ -1667,7 +1697,7 @@ proxies:
     tls: true
     udp: true
     uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Россия
+  - name: Россия 2
     type: vless
     server: 168.113.141.114
     port: 443
