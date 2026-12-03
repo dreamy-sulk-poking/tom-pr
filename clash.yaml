@@ -91,110 +91,143 @@ proxy-groups:
   - name: Ключики ;3
     type: select
     proxies:
-      - Эстония
-      - Эстония 2
       - Швеция (YouTube без рекламы)
-      - Основной — Финляндия
-      - Основной — Швеция
-      - Кипр
-      - Китай
-      - Вьетнам
-      - Россия — Selectel
-      - Таджикистан
-      - Армения
-      - Россия
-      - Финляндия-NEW
+      - Эстония
+      - Швеция (YouTube без рекламы) 2
+      - Эстония 2
+      - Эстония 3
+      - Россия из-за рубежа
       - Антарктида
       - Украина
-      - Исландия
-      - Виргинские острова
+      - Китай
+      - Таджикистан
       - ОАЭ
+      - Китай 2
+      - Россия — Selectel
+      - Армения
+      - Исландия
       - Беларусь
+      - Беларусь 2
+      - Вьетнам
+      - Украина 2
+      - Антарктида 2
+      - Армения 2
+      - Россия
+      - Виргинские острова
+      - Таджикистан 2
+      - Кипр
+      - Кипр 2
+      - Вьетнам 2
+      - Финляндия-NEW
       - Россия 2
-      - Польша
-      - Белый список 33b
-      - Основной — Польша
-      - Авто выбор
-      - Белый список 7a
-      - Финляндия
-      - Основной — Германия
+      - Виргинские острова 2
+      - Россия 3
       - Германия
+      - Германия 2
+      - Белый список 33b
       - Албания (YouTube без рекламы)
-      - Основной — Латвия
-      - Нидерланды
-      - Белый список 6a
-      - Белый список 7b
-      - 'LTE Россия #1 · ×0.5'
-      - Франция (Gemini, Торренты)
-      - Авто | Самый быстрый
-      - Белый список 5b
-      - Белый список 5a
-      - Литва 2
-      - Основной — Великобритания
+      - Авто выбор
+      - Польша
+      - Финляндия
       - Литва (YouTube без рекламы)
-      - Италия
-      - Белый список 30a
-      - Белый список 30b
-      - Белый список 32a
-      - Литва
-      - Белый список 10a
-      - 'При ограничениях #3'
+      - Германия 3
+      - Албания (YouTube без рекламы) 2
+      - Белый список 7b
+      - Нидерланды
+      - Авто выбор 2
+      - Великобритания
+      - Авто | Самый быстрый
+      - Белый список 6a
+      - Польша 2
+      - Литва (YouTube без рекламы) 2
+      - Белый список 7a
+      - Белый список 5b
+      - Белый список 7a 2
+      - Белый список 5b 2
+      - Нидерланды 2
+      - Нидерланды 3
+      - 'LTE Россия #7 · ×0'
+      - Белый список 6a 2
+      - Франция (Gemini, Торренты)
+      - Франция (Gemini, Торренты) 2
+      - Белый список 6b
       - Чехия
-      - Белый список 31b
-      - Австрия
-      - Белый список 31a
-      - Основной — Москва
-      - 'При ограничениях #4'
-      - Белый список 12a
+      - Италия
+      - Белый список 8a
+      - Белый список 30a
+      - Литва
+      - Белый список 26b
+      - 'LTE Россия #10 · ×0'
+      - Белый список 26a
+      - LTE Авто Россия · ×1
+      - 'LTE Россия #8 · ×0.5'
+      - Белый список 10a
       - Белый список 32b
-      - 'При ограничениях #2'
-      - 'Автовыбор: При ограничениях'
-      - Швейцария (Gemini)
+      - Чехия 2
+      - Белый список 31a
+      - Чехия 3
+      - Белый список 32a
+      - 'LTE Россия #3 · ×0.5'
+      - Белый список 12a
+      - Белый список 8b
       - Австрия (Gemini)
       - Египет
-      - Португалия
-      - Швеция
       - Турция
+      - Белый список 5a
+      - Швеция
+      - Португалия
+      - 'LTE Россия #2 · ×0.5'
+      - Португалия 2
       - Румыния N1 (Торренты)
+      - Италия 2
+      - Белый список 7b 2
+      - Белый список 10a 2
+      - Литва 2
       - США
-      - Основной — США
+      - Турция 2
+      - Белый список 12a 2
+      - Австрия (Gemini) 2
+      - Белый список 31a 2
+      - Белый список 32b 2
+      - Белый список 31b
+      - Белый список 32a 2
+      - Белый список 31b 2
+      - Египет 2
+      - Австрия
+      - Белый список 30b
+      - Белый список 30b 2
+      - Белый список 30a 2
       - США 2
+      - Япония
+      - Италия 3
+      - Индия
+      - 'LTE Россия #1 · ×0.5'
       - США 3
+      - ОАЭ 2
+      - Сингапур
+      - Португалия 3
+      - Турция 3
+      - 'LTE Россия #5 · ×0.2'
       - США 4
-      - Основной — Канада
       - Казахстан
+      - Белый список 5a 2
+      - Польша 3
+      - Швейцария (Gemini)
+      - Белый список 33a
+      - Корея
+      - 'LTE Россия #4 · ×0.1'
+      - Белый список 33b 2
+      - Швейцария (Gemini) 2
+      - США 5
+      - США 6
+      - США 7
+      - США 8
       - Казахстан 2
       - США 2 2
       - Казахстан 3
-      - Япония
-      - Основной — Австралия
-      - Основной — Казахстан
-      - Белый список 33a
-      - Белый список 6b
-      - Россия из-за рубежа
-      - Германия 2
-      - Польша 2
-      - Нидерланды 2
-      - 'LTE Россия #7 · ×0'
-      - Чехия 2
-      - 'LTE Россия #2 · ×0.5'
-      - 'LTE Россия #6 · ×0.1'
-      - 'LTE Россия #10 · ×0'
-      - 'LTE Россия #8 · ×0.5'
-      - 'LTE Россия #1 · ×0.5 2'
-      - 'LTE Россия #3 · ×0.5'
-      - Португалия 2
-      - Италия 2
-      - США 5
-      - Турция 2
-      - 'LTE Россия #5 · ×0.2'
-      - Индия
-      - ОАЭ 2
-      - США 6
-      - Сингапур
-      - Корея
-      - 'LTE Россия #4 · ×0.1'
-      - 'LTE Россия #2 · ×0.5 2'
+      - Япония 2
+      - Белый список 33a 2
+      - Белый список 6b 2
       - Белый список 21b
       - Белый список 21a
       - Автовыбор LTE
@@ -203,35 +236,12 @@ proxy-groups:
       - Латвия
       - Белый список 23a
       - Белый список 23b
-      - Эстония 3
-      - Швеция 2
-      - Эстония 4
-      - Польша 3
-      - LTE proxy-23
-      - 'LTE Россия #8 · ×0.5 2'
-      - 'Германия #2'
-      - 'LTE Россия #3 · ×0.5 2'
-      - Германия 2 2
-      - США 7
-      - Великобритания
       - Польша 4
       - Польша 1
       - Россия-2
-      - Нидерланды 3
       - Нидерланды 4
-      - 'Автовыбор: Основные'
-      - proxy
-      - Нидерланды 5
-      - Италия 3
-      - Польша 1 2
-      - 🇷🇺 bridge-russia
-      - Австрия (Gemini) 2
-      - Австрия 2
-      - Латвия 2
-      - Финляндия 2
-      - Финляндия (резерв)
-      - 'При ограничениях #5'
-      - 'При ограничениях #6'
+      - Италия 4
+      - Австрия (Gemini) 3
 rule-providers:
   private-domains:
     type: http
@@ -290,6 +300,20 @@ rules:
   - RULE-SET,whitelist-domains,DIRECT
   - MATCH,Ключики ;3
 proxies:
+  - name: Швеция (YouTube без рекламы)
+    type: vless
+    server: sw-c.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8
+      short-id: 8718c58d3d51db59
+    servername: sw-c3.magazinnarubeva.ru
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
   - name: Эстония
     type: vless
     server: 185.155.55.44
@@ -304,21 +328,7 @@ proxies:
     tls: true
     udp: true
     uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Эстония 2
-    type: vless
-    server: 185.155.55.43
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: trN5x0amt2YuVzF2vZnK294YBAuh_zl5QkZjPyWz-TI
-      short-id: 8718c58d3d51db59
-    servername: jp3.findreplayfoals.com
-    tls: true
-    udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Швеция (YouTube без рекламы)
+  - name: Швеция (YouTube без рекламы) 2
     type: vless
     server: sw-c.gsupport.support
     port: 443
@@ -332,45 +342,73 @@ proxies:
     tls: true
     udp: true
     uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Основной — Финляндия
+  - name: Эстония 2
     type: vless
-    server: help.leadsyn.space
+    server: 185.155.55.44
     port: 443
     client-fingerprint: firefox
     flow: xtls-rprx-vision
     network: tcp
     reality-opts:
-      public-key: hz7u6R_75Gk7lB3O5Nmg51h6AdJWDv8ddHiiyJaqhAY
-      short-id: b96826d35d569313
-    servername: help.leadsyn.space
+      public-key: trN5x0amt2YuVzF2vZnK294YBAuh_zl5QkZjPyWz-TI
+      short-id: 8718c58d3d51db59
+    servername: jp1.promocodiums.com
     tls: true
     udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
-  - name: Основной — Швеция
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Эстония 3
     type: vless
-    server: contact.carmenlounge.space
+    server: 185.155.55.43
     port: 443
     client-fingerprint: firefox
     flow: xtls-rprx-vision
     network: tcp
     reality-opts:
-      public-key: 1fy8OLxI7DBYgkbzO0-P8SqvBkqmLgWpDSoQThaw61c
-      short-id: 31e82484d31c3459
-    servername: contact.carmenlounge.space
+      public-key: trN5x0amt2YuVzF2vZnK294YBAuh_zl5QkZjPyWz-TI
+      short-id: 8718c58d3d51db59
+    servername: jp3.findreplayfoals.com
     tls: true
     udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
-  - name: Кипр
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Россия из-за рубежа
     type: vless
-    server: cr.gsupport.support
-    port: 3443
+    server: 194.87.159.185
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: d3Wr4tJiBTG0ldy0p5qz9Gea40_8aub9Iv1oXNAHCC8
+      short-id: b9771653a69bd375
+    servername: ads.x5.ru
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: Антарктида
+    type: vless
+    server: an.gsupport.support
+    port: 443
     client-fingerprint: firefox
     flow: xtls-rprx-vision
     network: tcp
     reality-opts:
       public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
       short-id: 8718c58d3d51db59
-    servername: pl1.greenzone12.com
+    servername: pl2.greenzone12.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Украина
+    type: vless
+    server: ua.gsupport.support
+    port: 2443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: pl3.promocodiums.com
     tls: true
     udp: true
     uuid: 958e4608-6994-44df-975f-221ad2d0b132
@@ -384,21 +422,49 @@ proxies:
     reality-opts:
       public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
       short-id: 8718c58d3d51db59
-    servername: pl1.spidermanshopping.com
+    servername: pl3.promocodiums.com
     tls: true
     udp: true
     uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Вьетнам
+  - name: Таджикистан
     type: vless
-    server: vi.gsupport.support
-    port: 2443
+    server: tj.gsupport.support
+    port: 5443
     client-fingerprint: firefox
     flow: xtls-rprx-vision
     network: tcp
     reality-opts:
       public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
       short-id: 8718c58d3d51db59
-    servername: pl3.wolffast.net
+    servername: pl1.wolffast.net
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: ОАЭ
+    type: vless
+    server: uae.gsupport.support
+    port: 4443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: pl2.greenzone12.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Китай 2
+    type: vless
+    server: ch.gsupport.support
+    port: 3443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: pl1.spidermanshopping.com
     tls: true
     udp: true
     uuid: 958e4608-6994-44df-975f-221ad2d0b132
@@ -416,21 +482,105 @@ proxies:
     tls: true
     udp: true
     uuid: 9d2dd458-60a4-41f6-bf21-f43f7149fcf1
-  - name: Таджикистан
+  - name: Армения
     type: vless
-    server: tj.gsupport.support
-    port: 5443
+    server: am.gsupport.support
+    port: 4443
     client-fingerprint: firefox
     flow: xtls-rprx-vision
     network: tcp
     reality-opts:
       public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
       short-id: 8718c58d3d51db59
-    servername: pl1.wolffast.net
+    servername: pl1.freehiliters.com
     tls: true
     udp: true
     uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Армения
+  - name: Исландия
+    type: vless
+    server: ie.gsupport.support
+    port: 1443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: pl1.greenzone12.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Беларусь
+    type: vless
+    server: bel.gsupport.support
+    port: 1443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: pl2.freehiliters.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Беларусь 2
+    type: vless
+    server: bel.gsupport.support
+    port: 1443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: pl3.findreplayfoals.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Вьетнам
+    type: vless
+    server: vi.gsupport.support
+    port: 2443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: pl3.wolffast.net
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Украина 2
+    type: vless
+    server: ua.gsupport.support
+    port: 2443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: pl2.spidermanshopping.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Антарктида 2
+    type: vless
+    server: an.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: pl3.wolffast.net
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Армения 2
     type: vless
     server: am.gsupport.support
     port: 4443
@@ -454,7 +604,77 @@ proxies:
     reality-opts:
       public-key: trN5x0amt2YuVzF2vZnK294YBAuh_zl5QkZjPyWz-TI
       short-id: 8718c58d3d51db59
-    servername: ru1.greenzone12.com
+    servername: ru3.wolffast.net
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Виргинские острова
+    type: vless
+    server: vr.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: pl2.promocodiums.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Таджикистан 2
+    type: vless
+    server: tj.gsupport.support
+    port: 5443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: pl3.wolffast.net
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Кипр
+    type: vless
+    server: cr.gsupport.support
+    port: 3443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: pl1.greenzone12.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Кипр 2
+    type: vless
+    server: cr.gsupport.support
+    port: 3443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: pl2.wolffast.net
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Вьетнам 2
+    type: vless
+    server: vi.gsupport.support
+    port: 2443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: pl3.freehiliters.com
     tls: true
     udp: true
     uuid: 958e4608-6994-44df-975f-221ad2d0b132
@@ -471,49 +691,21 @@ proxies:
     tls: true
     udp: true
     uuid: f9d6050d-03d8-4963-95a2-16e9ce4baf67
-  - name: Антарктида
+  - name: Россия 2
     type: vless
-    server: an.gsupport.support
+    server: 168.113.141.114
     port: 443
     client-fingerprint: firefox
     flow: xtls-rprx-vision
     network: tcp
     reality-opts:
-      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      public-key: trN5x0amt2YuVzF2vZnK294YBAuh_zl5QkZjPyWz-TI
       short-id: 8718c58d3d51db59
-    servername: pl3.wolffast.net
+    servername: ru1.greenzone12.com
     tls: true
     udp: true
     uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Украина
-    type: vless
-    server: ua.gsupport.support
-    port: 2443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
-      short-id: 8718c58d3d51db59
-    servername: pl2.spidermanshopping.com
-    tls: true
-    udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Исландия
-    type: vless
-    server: ie.gsupport.support
-    port: 1443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
-      short-id: 8718c58d3d51db59
-    servername: pl1.greenzone12.com
-    tls: true
-    udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Виргинские острова
+  - name: Виргинские острова 2
     type: vless
     server: vr.gsupport.support
     port: 443
@@ -527,35 +719,7 @@ proxies:
     tls: true
     udp: true
     uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: ОАЭ
-    type: vless
-    server: uae.gsupport.support
-    port: 4443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
-      short-id: 8718c58d3d51db59
-    servername: pl2.greenzone12.com
-    tls: true
-    udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Беларусь
-    type: vless
-    server: bel.gsupport.support
-    port: 1443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
-      short-id: 8718c58d3d51db59
-    servername: pl3.findreplayfoals.com
-    tls: true
-    udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Россия 2
+  - name: Россия 3
     type: vless
     server: 89.169.138.59
     port: 443
@@ -569,19 +733,34 @@ proxies:
     tls: true
     udp: true
     uuid: 9d2dd458-60a4-41f6-bf21-f43f7149fcf1
-  - name: Польша
+  - name: Германия
     type: vless
-    server: 176.109.104.71
-    port: 35443
+    server: de.delivery-4f1c.com
+    port: 443
     client-fingerprint: firefox
+    flow: xtls-rprx-vision
     network: tcp
     reality-opts:
-      public-key: H0eM9lnjHO9QitbNp4VkTwEUxU2DkVh8_HHZyv-KlFI
-      short-id: 85805fc083a72e
-    servername: lv.filezix.com
+      public-key: z_Rn0Vvq1GB39RhN6v7DhdtD-kS0XZa_je0h-no_hWs
+      short-id: 59eee550a1014198
+    servername: de.delivery-4f1c.com
     tls: true
     udp: true
-    uuid: 9afb299b-c553-4013-b506-dc215c130b15
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: Германия 2
+    type: vless
+    server: de-n3.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: de2.findreplayfoals.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
   - name: Белый список 33b
     type: vless
     server: 158.160.144.108
@@ -595,21 +774,21 @@ proxies:
     servername: max.ru
     tls: true
     udp: true
-    uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
-  - name: Основной — Польша
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Албания (YouTube без рекламы)
     type: vless
-    server: guide.leadns.org
+    server: al-n1.gsupport.support
     port: 443
     client-fingerprint: firefox
     flow: xtls-rprx-vision
     network: tcp
     reality-opts:
-      public-key: fl-1TlVHZCtS4EyeLo9c7rckBhjDPESZJMYQaF_nIiE
-      short-id: 39b669871ccf7b18
-    servername: guide.leadns.org
+      public-key: trN5x0amt2YuVzF2vZnK294YBAuh_zl5QkZjPyWz-TI
+      short-id: 8718c58d3d51db59
+    servername: al2.magazinnarubeva.ru
     tls: true
     udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
   - name: Авто выбор
     type: vless
     server: auto.gsupport.support
@@ -621,6 +800,187 @@ proxies:
       public-key: hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8
       short-id: 8718c58d3d51db59
     servername: en2.magazinnarubeva.ru
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Польша
+    type: vless
+    server: 176.109.104.71
+    port: 35443
+    client-fingerprint: firefox
+    network: tcp
+    reality-opts:
+      public-key: H0eM9lnjHO9QitbNp4VkTwEUxU2DkVh8_HHZyv-KlFI
+      short-id: 85805fc083a72e
+    servername: lv.filezix.com
+    tls: true
+    udp: true
+    uuid: 9afb299b-c553-4013-b506-dc215c130b15
+  - name: Финляндия
+    type: vless
+    server: 95.174.95.10
+    port: 443
+    client-fingerprint: firefox
+    network: tcp
+    reality-opts:
+      public-key: DUb4G2CI_DDFY_5yh4fEB9AGG2ot7VMjIShFPFs5fHY
+      short-id: 1d32a72a68cea903
+    servername: send.filezix.com
+    tls: true
+    udp: true
+    uuid: 07de69b1-858a-473d-8a8b-c49d1deb45d8
+  - name: Литва (YouTube без рекламы)
+    type: vless
+    server: li-n1.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8
+      short-id: 8718c58d3d51db59
+    servername: li3.freehiliters.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Германия 3
+    type: vless
+    server: de-n3.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: de3.spidermanshopping.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Албания (YouTube без рекламы) 2
+    type: vless
+    server: al-n1.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: trN5x0amt2YuVzF2vZnK294YBAuh_zl5QkZjPyWz-TI
+      short-id: 8718c58d3d51db59
+    servername: al1.wolffast.net
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Белый список 7b
+    type: vless
+    server: 188.225.42.42
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Нидерланды
+    type: vless
+    server: nl.shard-2b7c.com
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: X7y7GGY_pGPtTwr-9k0OKZBuE_n5MVeFkNXou7TQ_DY
+      short-id: 41b42908df0833a6
+    servername: nl.shard-2b7c.com
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: Авто выбор 2
+    type: vless
+    server: auto.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8
+      short-id: 8718c58d3d51db59
+    servername: en3.spidermanshopping.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Великобритания
+    type: vless
+    server: en-n1.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8
+      short-id: 8718c58d3d51db59
+    servername: en1.freehiliters.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Авто | Самый быстрый
+    type: vless
+    server: free.menzyla.ru
+    port: 1443
+    client-fingerprint: firefox
+    network: tcp
+    reality-opts:
+      public-key: 26c5m6jTHL6AVsBqj7bPr2WplTnvAzB-A9InUCRuc2w
+      short-id: 0ac9
+    servername: filezix.ru
+    tls: true
+    udp: true
+    uuid: 9632a51c-aa0b-4937-8a10-f4f9016f5a35
+  - name: Белый список 6a
+    type: vless
+    server: 188.225.39.10
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Польша 2
+    type: vless
+    server: pl1.relay-9e0b.com
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JoIT56dCrKkeYJWSPA6-rllSqlXYKPg1rC2w7D_xogU
+      short-id: 212a8beb0ea4817b
+    servername: pl1.relay-9e0b.com
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: Литва (YouTube без рекламы) 2
+    type: vless
+    server: li-n1.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8
+      short-id: 8718c58d3d51db59
+    servername: li2.findreplayfoals.com
     tls: true
     udp: true
     uuid: 958e4608-6994-44df-975f-221ad2d0b132
@@ -638,162 +998,7 @@ proxies:
     servername: i0.photo.2gis.com
     tls: true
     udp: true
-    uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
-  - name: Финляндия
-    type: vless
-    server: 95.174.95.10
-    port: 443
-    client-fingerprint: firefox
-    network: tcp
-    reality-opts:
-      public-key: DUb4G2CI_DDFY_5yh4fEB9AGG2ot7VMjIShFPFs5fHY
-      short-id: 1d32a72a68cea903
-    servername: send.filezix.com
-    tls: true
-    udp: true
-    uuid: 07de69b1-858a-473d-8a8b-c49d1deb45d8
-  - name: Основной — Германия
-    type: vless
-    server: edu.leadmedia.space
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: V_ElVis-FRUV_VVfc3OARl7GAJk83zBEPpw03FfPN3Q
-      short-id: 6c02cf6b4c948424
-    servername: edu.leadmedia.space
-    tls: true
-    udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
-  - name: Германия
-    type: vless
-    server: de-n3.gsupport.support
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
-      short-id: 8718c58d3d51db59
-    servername: de2.findreplayfoals.com
-    tls: true
-    udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Албания (YouTube без рекламы)
-    type: vless
-    server: al-n1.gsupport.support
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: trN5x0amt2YuVzF2vZnK294YBAuh_zl5QkZjPyWz-TI
-      short-id: 8718c58d3d51db59
-    servername: al1.wolffast.net
-    tls: true
-    udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Основной — Латвия
-    type: vless
-    server: media.leadsyn.space
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc
-      short-id: 4523f6666f8f0588
-    servername: media.leadsyn.space
-    tls: true
-    udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
-  - name: Нидерланды
-    type: vless
-    server: nl-c.gsupport.support
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
-      short-id: 8718c58d3d51db59
-    servername: nl-c2.greenzone12.com
-    tls: true
-    udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Белый список 6a
-    type: vless
-    server: 188.225.39.10
-    port: 8443
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: grpc
-    network: grpc
-    reality-opts:
-      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
-      short-id: 16ee3a5f0387c553
-    servername: i0.photo.2gis.com
-    tls: true
-    udp: true
-    uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
-  - name: Белый список 7b
-    type: vless
-    server: 188.225.42.42
-    port: 8443
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: grpc
-    network: grpc
-    reality-opts:
-      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
-      short-id: 16ee3a5f0387c553
-    servername: max.ru
-    tls: true
-    udp: true
-    uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
-  - name: 'LTE Россия #1 · ×0.5'
-    type: vless
-    server: 80.93.187.72
-    port: 8443
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: grpc
-    network: grpc
-    reality-opts:
-      public-key: K_8CkSWnFAydSmPUwLnU0KtuByoTKpLLJq3fyo7mSlg
-      short-id: 6cb1cc990844be02
-    servername: cdnc.storage-f4a1.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: Франция (Gemini, Торренты)
-    type: vless
-    server: fr-m1.gsupport.support
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
-      short-id: 8718c58d3d51db59
-    servername: fr3.freehiliters.com
-    tls: true
-    udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Авто | Самый быстрый
-    type: vless
-    server: free.menzyla.ru
-    port: 1443
-    client-fingerprint: firefox
-    network: tcp
-    reality-opts:
-      public-key: 26c5m6jTHL6AVsBqj7bPr2WplTnvAzB-A9InUCRuc2w
-      short-id: 0ac9
-    servername: filezix.ru
-    tls: true
-    udp: true
-    uuid: 9632a51c-aa0b-4937-8a10-f4f9016f5a35
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
   - name: Белый список 5b
     type: vless
     server: 188.225.75.136
@@ -809,9 +1014,9 @@ proxies:
     tls: true
     udp: true
     uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
-  - name: Белый список 5a
+  - name: Белый список 7a 2
     type: vless
-    server: 188.225.75.136
+    server: 188.225.42.42
     port: 8443
     client-fingerprint: firefox
     grpc-opts:
@@ -824,7 +1029,179 @@ proxies:
     tls: true
     udp: true
     uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
-  - name: Литва 2
+  - name: Белый список 5b 2
+    type: vless
+    server: 188.225.75.136
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Нидерланды 2
+    type: vless
+    server: nl-c.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: nl-c2.greenzone12.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Нидерланды 3
+    type: vless
+    server: nl-c.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: nl-c1.wolffast.net
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: 'LTE Россия #7 · ×0'
+    type: vless
+    server: 80.93.187.72
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: voquRDCamuGV8Gv3rtdXMmT-jdWSYeS02ElcYMlU3AI
+      short-id: d427447fe32f4c5c
+    servername: cdn127.storage-f4a1.com
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: Белый список 6a 2
+    type: vless
+    server: 188.225.39.10
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
+  - name: Франция (Gemini, Торренты)
+    type: vless
+    server: fr-m1.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: fr3.freehiliters.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Франция (Gemini, Торренты) 2
+    type: vless
+    server: fr-m1.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: fr2.findreplayfoals.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Белый список 6b
+    type: vless
+    server: 188.225.39.10
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Чехия
+    type: vless
+    server: czr4.storage-f4a1.com
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: awSXFMuiyWklutN7WsnOrRuZ_VQ7BVSeveLvVpUoVjY
+      short-id: a0cffca602c71c2e
+    servername: czr4.storage-f4a1.com
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: Италия
+    type: vless
+    server: 31.58.94.100
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8
+      short-id: 8718c58d3d51db59
+    servername: li3.wolffast.net
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Белый список 8a
+    type: vless
+    server: 188.225.37.101
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 30a
+    type: vless
+    server: 168.113.141.114
+    port: 8443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
+  - name: Литва
     type: vless
     server: li-n249.greenzone12.com
     port: 443
@@ -852,118 +1229,103 @@ proxies:
         hMaxRequestTimes: 0
         hMaxReusableSecs: 1800-3000
         maxConnections: 2
-  - name: Основной — Великобритания
+  - name: Белый список 26b
     type: vless
-    server: admin.lead-conn.space
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: pPK0oK9nXx8CpvHdhkAQj93MpK3LeOP61Lbgt3ELYlc
-      short-id: 66498be62b2066e7
-    servername: admin.lead-conn.space
-    tls: true
-    udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
-  - name: Литва (YouTube без рекламы)
-    type: vless
-    server: li-n1.gsupport.support
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8
-      short-id: 8718c58d3d51db59
-    servername: li3.freehiliters.com
-    tls: true
-    udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Италия
-    type: vless
-    server: 31.58.94.100
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8
-      short-id: 8718c58d3d51db59
-    servername: li2.spidermanshopping.com
-    tls: true
-    udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Белый список 30a
-    type: vless
-    server: 168.113.141.114
+    server: 87.228.32.11
     port: 8443
     client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
     reality-opts:
-      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
-      short-id: 7755e972daf8eec8
-    servername: i0.photo.2gis.com
-    tls: true
-    udp: true
-    uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
-  - name: Белый список 30b
-    type: vless
-    server: 168.113.141.114
-    port: 8443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
-      short-id: 7755e972daf8eec8
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
     servername: max.ru
     tls: true
     udp: true
-    uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
-  - name: Белый список 32a
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: 'LTE Россия #10 · ×0'
     type: vless
-    server: 51.250.119.97
+    server: kepiilm4.edgecdn.pro
+    port: 443
+    client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: h9r60gGHEMPqI6lIChD4ZEq1ggY0POIVMN51gznxKCI
+      short-id: 2c35d0a1dc4c4c7f
+    servername: cdn128.storage-f4a1.com
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: Белый список 26a
+    type: vless
+    server: 87.228.32.11
     port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: LTE Авто Россия · ×1
+    type: vless
+    server: 185.86.147.241
+    port: 443
     client-fingerprint: firefox
     flow: xtls-rprx-vision
     network: tcp
     reality-opts:
-      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
-      short-id: 7755e972daf8eec8
-    servername: i0.photo.2gis.com
+      public-key: 1V__35VyFTXeyxkk0_IyLXJxDPv7KeRs44Nr1_SLZ18
+      short-id: 59eee550a1014198
+    servername: cindercore.dev
     tls: true
     udp: true
-    uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
-  - name: Литва
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: 'LTE Россия #8 · ×0.5'
     type: vless
-    server: li-n249.greenzone12.com
+    server: tochkacdn.top
     port: 443
-    client-fingerprint: edge
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: firefox
     network: xhttp
-    reality-opts:
-      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
-      short-id: 8718c58d3d51db59
-    servername: li-o1.greenzone12.com
+    servername: bioton-trade.ru
     tls: true
     udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
     xhttp-opts:
-      headers: {}
+      host: tochkacdn.top
       mode: packet-up
-      noGRPCHeader: false
-      path: /api/client/update
-      scMaxEachPostBytes: 1e+06
-      scMinPostsIntervalMs: 30
+      noSSEHeader: true
+      path: /player/collect/cf07858f9f4b/
+      scMaxBufferedPosts: 30
+      scMaxEachPostBytes: '1000000'
+      scMinPostsIntervalMs: 5-20
       scStreamUpServerSecs: 20-80
+      seqKey: id
+      seqPlacement: query
+      sessionIDKey: auth
+      sessionIDLength: '20'
+      sessionIDPlacement: query
+      sessionIDTable: alphabet
+      sessionKey: auth
+      sessionPlacement: query
+      uplinkDataKey: X-Ver
+      uplinkDataPlacement: body
+      uplinkHTTPMethod: GET
       xPaddingBytes: 100-1000
-      xmux:
-        cMaxReuseTimes: 0
-        hKeepAlivePeriod: 0
-        hMaxRequestTimes: 0
-        hMaxReusableSecs: 1800-3000
-        maxConnections: 2
+      xPaddingHeader: api_v1
+      xPaddingKey: xss
+      xPaddingMethod: tokenish
+      xPaddingObfsMode: true
+      xPaddingPlacement: query
   - name: Белый список 10a
     type: vless
     server: tochkacdn.top
@@ -1003,37 +1365,9 @@ proxies:
       xPaddingMethod: tokenish
       xPaddingObfsMode: true
       xPaddingPlacement: query
-  - name: 'При ограничениях #3'
+  - name: Белый список 32b
     type: vless
-    server: 109.73.201.148
-    port: 8443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc
-      short-id: 7a7d1701b0c6b8f5
-    servername: cocoon-ai.ru
-    tls: true
-    udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
-  - name: Чехия
-    type: vless
-    server: cz-n1.gsupport.support
-    port: 4443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8
-      short-id: 8718c58d3d51db59
-    servername: pr2.findreplayfoals.com
-    tls: true
-    udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Белый список 31b
-    type: vless
-    server: 158.160.144.108
+    server: 51.250.119.97
     port: 8443
     client-fingerprint: firefox
     flow: xtls-rprx-vision
@@ -1045,20 +1379,20 @@ proxies:
     tls: true
     udp: true
     uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
-  - name: Австрия
+  - name: Чехия 2
     type: vless
-    server: at.shard-2b7c.com
-    port: 443
+    server: cz-n1.gsupport.support
+    port: 4443
     client-fingerprint: firefox
     flow: xtls-rprx-vision
     network: tcp
     reality-opts:
-      public-key: wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg
-      short-id: 98753667b2406829
-    servername: at.shard-2b7c.com
+      public-key: hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8
+      short-id: 8718c58d3d51db59
+    servername: pr3.freehiliters.com
     tls: true
     udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
   - name: Белый список 31a
     type: vless
     server: 158.160.144.108
@@ -1073,35 +1407,362 @@ proxies:
     tls: true
     udp: true
     uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
-  - name: Основной — Москва
+  - name: Чехия 3
     type: vless
-    server: uploads.leadsyn.space
-    port: 443
+    server: cz-n1.gsupport.support
+    port: 4443
     client-fingerprint: firefox
     flow: xtls-rprx-vision
     network: tcp
     reality-opts:
-      public-key: SZUmb0PTCN-kbPe-OWXlhqWj5u3JHTRsnGIOCevF5Bo
-      short-id: b6e3a73df4979b0c
-    servername: uploads.leadsyn.space
+      public-key: hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8
+      short-id: 8718c58d3d51db59
+    servername: pr2.findreplayfoals.com
     tls: true
     udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
-  - name: 'При ограничениях #4'
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Белый список 32a
     type: vless
-    server: 188.225.45.209
-    port: 443
+    server: 51.250.119.97
+    port: 8443
     client-fingerprint: firefox
     flow: xtls-rprx-vision
     network: tcp
     reality-opts:
-      public-key: ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc
-      short-id: 7a7d1701b0c6b8f5
-    servername: bulkin-drive.ru
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: i0.photo.2gis.com
     tls: true
     udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
+    uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
+  - name: 'LTE Россия #3 · ×0.5'
+    type: vless
+    server: 46.8.210.16
+    port: 8880
+    network: xhttp
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+    xhttp-opts:
+      mode: auto
+      path: /api/v2/sync
   - name: Белый список 12a
+    type: vless
+    server: b423tanz.edgecdn.pro
+    port: 443
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: firefox
+    network: xhttp
+    servername: account.hpam.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+    xhttp-opts:
+      host: locationfree.icu
+      mode: packet-up
+      noSSEHeader: true
+      path: /client/metrics/d37e48b669aa/
+      scMaxBufferedPosts: 30
+      scMaxEachPostBytes: '1000000'
+      scMinPostsIntervalMs: 5-20
+      scStreamUpServerSecs: 20-80
+      seqKey: id
+      seqPlacement: query
+      sessionIDKey: auth
+      sessionIDLength: '20'
+      sessionIDPlacement: query
+      sessionIDTable: alphabet
+      sessionKey: auth
+      sessionPlacement: query
+      uplinkDataKey: X-Ver
+      uplinkDataPlacement: body
+      uplinkHTTPMethod: GET
+      xPaddingBytes: 100-1000
+      xPaddingHeader: api_v1
+      xPaddingKey: xss
+      xPaddingMethod: tokenish
+      xPaddingObfsMode: true
+      xPaddingPlacement: query
+  - name: Белый список 8b
+    type: vless
+    server: 188.225.37.101
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Австрия (Gemini)
+    type: vless
+    server: au-n1.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8
+      short-id: 8718c58d3d51db59
+    servername: au2.wolffast.net
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Египет
+    type: vless
+    server: eg.gsupport.support
+    port: 1443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: pl2.spidermanshopping.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Турция
+    type: vless
+    server: tr-n1.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: pl3.freehiliters.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Белый список 5a
+    type: vless
+    server: 188.225.75.136
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Швеция
+    type: vless
+    server: se.menzyla.ru
+    port: 443
+    client-fingerprint: chrome
+    network: xhttp
+    reality-opts:
+      public-key: kEJJzX9IsJXwCdncKBZngFb4yC4rDceOIBH94f7dbhg
+      short-id: 6a54d7fd219fce1e
+    servername: se.filezix.com
+    tls: true
+    udp: true
+    uuid: abee78f8-f562-48bc-b3fe-5446a55da058
+    xhttp-opts:
+      mode: stream-one
+      path: /
+  - name: Португалия
+    type: vless
+    server: pt-n1.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: trN5x0amt2YuVzF2vZnK294YBAuh_zl5QkZjPyWz-TI
+      short-id: 8718c58d3d51db59
+    servername: pt3.promocodiums.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: 'LTE Россия #2 · ×0.5'
+    type: vless
+    server: 46.8.210.157
+    port: 8880
+    network: xhttp
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+    xhttp-opts:
+      mode: auto
+      path: /api/v2/sync
+  - name: Португалия 2
+    type: vless
+    server: pt-n1.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: trN5x0amt2YuVzF2vZnK294YBAuh_zl5QkZjPyWz-TI
+      short-id: 8718c58d3d51db59
+    servername: pt2.magazinnarubeva.ru
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Румыния N1 (Торренты)
+    type: vless
+    server: 196.245.156.50
+    port: 443
+    client-fingerprint: firefox
+    network: xhttp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+    xhttp-opts:
+      headers: {}
+      mode: packet-up
+      noGRPCHeader: false
+      path: /api/client/update
+      scMaxEachPostBytes: 1e+06
+      scMinPostsIntervalMs: 30
+      scStreamUpServerSecs: 20-80
+      xPaddingBytes: 100-1000
+      xmux:
+        cMaxReuseTimes: 0
+        hKeepAlivePeriod: 0
+        hMaxRequestTimes: 0
+        hMaxReusableSecs: 1800-3000
+        maxConnections: 2
+  - name: Италия 2
+    type: vless
+    server: 31.58.94.100
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8
+      short-id: 8718c58d3d51db59
+    servername: li2.spidermanshopping.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Белый список 7b 2
+    type: vless
+    server: 188.225.42.42
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
+  - name: Белый список 10a 2
+    type: vless
+    server: tochkacdn.top
+    port: 443
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: firefox
+    network: xhttp
+    servername: filoor.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+    xhttp-opts:
+      host: tochkacdn.top
+      mode: packet-up
+      noSSEHeader: true
+      path: /service/collect/6b25cc95808a/
+      scMaxBufferedPosts: 30
+      scMaxEachPostBytes: '1000000'
+      scMinPostsIntervalMs: 5-20
+      scStreamUpServerSecs: 20-80
+      seqKey: id
+      seqPlacement: query
+      sessionIDKey: auth
+      sessionIDLength: '20'
+      sessionIDPlacement: query
+      sessionIDTable: alphabet
+      sessionKey: auth
+      sessionPlacement: query
+      uplinkDataKey: X-Ver
+      uplinkDataPlacement: body
+      uplinkHTTPMethod: GET
+      xPaddingBytes: 100-1000
+      xPaddingHeader: api_v1
+      xPaddingKey: xss
+      xPaddingMethod: tokenish
+      xPaddingObfsMode: true
+      xPaddingPlacement: query
+  - name: Литва 2
+    type: vless
+    server: li-n249.greenzone12.com
+    port: 443
+    client-fingerprint: edge
+    network: xhttp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: li-o1.greenzone12.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+    xhttp-opts:
+      headers: {}
+      mode: packet-up
+      noGRPCHeader: false
+      path: /api/client/update
+      scMaxEachPostBytes: 1e+06
+      scMinPostsIntervalMs: 30
+      scStreamUpServerSecs: 20-80
+      xPaddingBytes: 100-1000
+      xmux:
+        cMaxReuseTimes: 0
+        hKeepAlivePeriod: 0
+        hMaxRequestTimes: 0
+        hMaxReusableSecs: 1800-3000
+        maxConnections: 2
+  - name: США
+    type: vless
+    server: us-n1.wolffast.net
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: us2.freehiliters.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Турция 2
+    type: vless
+    server: tr-n1.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: pl3.findreplayfoals.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Белый список 12a 2
     type: vless
     server: b423tanz.edgecdn.pro
     port: 443
@@ -1140,63 +1801,7 @@ proxies:
       xPaddingMethod: tokenish
       xPaddingObfsMode: true
       xPaddingPlacement: query
-  - name: Белый список 32b
-    type: vless
-    server: 51.250.119.97
-    port: 8443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
-      short-id: 7755e972daf8eec8
-    servername: max.ru
-    tls: true
-    udp: true
-    uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
-  - name: 'При ограничениях #2'
-    type: vless
-    server: 188.225.73.34
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc
-      short-id: 7a7d1701b0c6b8f5
-    servername: lit-sport.ru
-    tls: true
-    udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
-  - name: 'Автовыбор: При ограничениях'
-    type: vless
-    server: 188.225.45.157
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc
-      short-id: 7a7d1701b0c6b8f5
-    servername: cummit.ru
-    tls: true
-    udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
-  - name: Швейцария (Gemini)
-    type: vless
-    server: si-n1.gsupport.support
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8
-      short-id: 8718c58d3d51db59
-    servername: si3.wolffast.net
-    tls: true
-    udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Австрия (Gemini)
+  - name: Австрия (Gemini) 2
     type: vless
     server: au-n1.gsupport.support
     port: 443
@@ -1210,7 +1815,77 @@ proxies:
     tls: true
     udp: true
     uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Египет
+  - name: Белый список 31a 2
+    type: vless
+    server: 158.160.144.108
+    port: 8443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 32b 2
+    type: vless
+    server: 51.250.119.97
+    port: 8443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 31b
+    type: vless
+    server: 158.160.144.108
+    port: 8443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 32a 2
+    type: vless
+    server: 51.250.119.97
+    port: 8443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 31b 2
+    type: vless
+    server: 158.160.144.108
+    port: 8443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
+  - name: Египет 2
     type: vless
     server: eg.gsupport.support
     port: 1443
@@ -1224,9 +1899,79 @@ proxies:
     tls: true
     udp: true
     uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Португалия
+  - name: Австрия
     type: vless
-    server: pt-n1.gsupport.support
+    server: at.shard-2b7c.com
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg
+      short-id: 98753667b2406829
+    servername: at.shard-2b7c.com
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: Белый список 30b
+    type: vless
+    server: 168.113.141.114
+    port: 8443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 30b 2
+    type: vless
+    server: 168.113.141.114
+    port: 8443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
+  - name: Белый список 30a 2
+    type: vless
+    server: 168.113.141.114
+    port: 8443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: США 2
+    type: vless
+    server: 45.58.120.44
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: us2.promocodiums.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Япония
+    type: vless
+    server: jp.gsupport.support
     port: 443
     client-fingerprint: firefox
     flow: xtls-rprx-vision
@@ -1234,167 +1979,148 @@ proxies:
     reality-opts:
       public-key: trN5x0amt2YuVzF2vZnK294YBAuh_zl5QkZjPyWz-TI
       short-id: 8718c58d3d51db59
-    servername: pt2.magazinnarubeva.ru
+    servername: jp3.wolffast.net
     tls: true
     udp: true
     uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Швеция
+  - name: Италия 3
     type: vless
-    server: se.menzyla.ru
-    port: 443
-    client-fingerprint: chrome
+    server: 194.87.159.184
+    port: 7443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: kAzx6GNWmGt23WF5vJX59Qki3msisrtWz2yt53iXfRU
+      short-id: cd4c75292ce9cf5f
+    servername: itr.storage-f4a1.com
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: Индия
+    type: vless
+    server: inr4.storage-f4a1.com
+    port: 5443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: -YC9uE8ICF1ub3QvSuukIy-woZJucpD3PalAgFyuPUY
+      short-id: 8764ccb4834c5053
+    servername: inr4.storage-f4a1.com
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: 'LTE Россия #1 · ×0.5'
+    type: vless
+    server: 46.8.210.157
+    port: 8881
     network: xhttp
-    reality-opts:
-      public-key: kEJJzX9IsJXwCdncKBZngFb4yC4rDceOIBH94f7dbhg
-      short-id: 6a54d7fd219fce1e
-    servername: se.filezix.com
-    tls: true
     udp: true
-    uuid: abee78f8-f562-48bc-b3fe-5446a55da058
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
     xhttp-opts:
-      mode: stream-one
-      path: /
-  - name: Турция
-    type: vless
-    server: tr-n1.gsupport.support
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
-      short-id: 8718c58d3d51db59
-    servername: pl3.findreplayfoals.com
-    tls: true
-    udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Румыния N1 (Торренты)
-    type: vless
-    server: 196.245.156.50
-    port: 443
-    client-fingerprint: firefox
-    network: xhttp
-    reality-opts:
-      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
-      short-id: 8718c58d3d51db59
-    servername: i0.photo.2gis.com
-    tls: true
-    udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
-    xhttp-opts:
-      headers: {}
-      mode: packet-up
-      noGRPCHeader: false
-      path: /api/client/update
-      scMaxEachPostBytes: 1e+06
-      scMinPostsIntervalMs: 30
-      scStreamUpServerSecs: 20-80
-      xPaddingBytes: 100-1000
-      xmux:
-        cMaxReuseTimes: 0
-        hKeepAlivePeriod: 0
-        hMaxRequestTimes: 0
-        hMaxReusableSecs: 1800-3000
-        maxConnections: 2
-  - name: США
-    type: vless
-    server: us-n1.wolffast.net
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
-      short-id: 8718c58d3d51db59
-    servername: us2.greenzone12.com
-    tls: true
-    udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Основной — США
-    type: vless
-    server: store.gta-trade.com
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: e90NAEDhHpMUlDwtBTANWw-3T6zWj6MblxiNd8YEtSA
-      short-id: aa860424315e57f4
-    servername: store.gta-trade.com
-    tls: true
-    udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
-  - name: США 2
-    type: vless
-    server: us-n1.wolffast.net
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
-      short-id: 8718c58d3d51db59
-    servername: us1.greenzone12.com
-    tls: true
-    udp: true
-    uuid: aa54d9f0-35aa-430a-a64d-d406022a9b8c
+      mode: auto
+      path: /api/v2/sync
   - name: США 3
     type: vless
-    server: us-n1.wolffast.net
+    server: us1.relay-9e0b.com
     port: 443
     client-fingerprint: firefox
     flow: xtls-rprx-vision
     network: tcp
     reality-opts:
-      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
-      short-id: 8718c58d3d51db59
-    servername: us3.greenzone12.com
+      public-key: S6t9-gOX2mxWKNGvGSJ8NxDdlJy78d4gN2-wv2d0hFw
+      short-id: 8319913f2e5f5711
+    servername: us1.relay-9e0b.com
     tls: true
     udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: ОАЭ 2
+    type: vless
+    server: aer.storage-f4a1.com
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: 0MGC-zWxPBkP1p2pq5Al6O1M7hicmpdAdb_AeOmUL1o
+      short-id: 41a2094624ed725c
+    servername: aer.storage-f4a1.com
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: Сингапур
+    type: vless
+    server: sgr.storage-f4a1.com
+    port: 8443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: 5ld1Ffz1h1TuH1UgX0xsUJkJpEI9YSyi3NnVfS2Yv1o
+      short-id: deadf212268a0560
+    servername: sgr.storage-f4a1.com
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: Португалия 3
+    type: vless
+    server: ptr.storage-f4a1.com
+    port: 6443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jODUPKAWisqGkSKr55MGC5s-WGDD4hiBppX3PDBWnVU
+      short-id: 05fc28290d3d5d43
+    servername: ptr.storage-f4a1.com
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: Турция 3
+    type: vless
+    server: trr2.storage-f4a1.com
+    port: 5443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: 9Cvc0oWRlVA0HZ9Uv8gKdBPjFiUcFBazPAsqDoZUgmc
+      short-id: 38b849f18dc32ecb
+    servername: trr2.storage-f4a1.com
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: 'LTE Россия #5 · ×0.2'
+    type: vless
+    server: 185.134.201.226
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: 1V__35VyFTXeyxkk0_IyLXJxDPv7KeRs44Nr1_SLZ18
+      short-id: 59eee550a1014198
+    servername: voidbytes.dev
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
   - name: США 4
     type: vless
-    server: us-n1.wolffast.net
+    server: us.shard-2b7c.com
     port: 443
     client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
     reality-opts:
-      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
-      short-id: 8718c58d3d51db59
-    servername: us1.promocodiums.com
+      public-key: S6t9-gOX2mxWKNGvGSJ8NxDdlJy78d4gN2-wv2d0hFw
+      short-id: 8319913f2e5f5711
+    servername: us.shard-2b7c.com
     tls: true
     udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Основной — Канада
-    type: vless
-    server: console.leadns.org
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: G5tb1LbsjiSn2F8mMZQPmprjl6h-WD_saip0Kdnxuxk
-      short-id: 1b0b728960f835eb
-    servername: console.leadns.org
-    tls: true
-    udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
   - name: Казахстан
-    type: vless
-    server: kz2.menzyla.ru
-    port: 1443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: p618kL7bIb6wfK2K2X_rQxJAKXT2IsIcxAZPvlkvKlA
-      short-id: f3
-    servername: api.filezix.ru
-    tls: true
-    udp: true
-    uuid: 05445bc7-e8ec-4891-a7aa-7b3703f92c8e
-  - name: Казахстан 2
     type: vless
     server: kzmain.gru1.cloud
     port: 443
@@ -1423,6 +2149,190 @@ proxies:
         hMaxRequestTimes: 0
         hMaxReusableSecs: 1800-3000
         maxConnections: 2
+  - name: Белый список 5a 2
+    type: vless
+    server: 188.225.75.136
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
+  - name: Польша 3
+    type: vless
+    server: pl-o1.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: pl2.findreplayfoals.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Швейцария (Gemini)
+    type: vless
+    server: si-n1.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8
+      short-id: 8718c58d3d51db59
+    servername: si3.magazinnarubeva.ru
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Белый список 33a
+    type: vless
+    server: 158.160.144.108
+    port: 7443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Корея
+    type: vless
+    server: krr.storage-f4a1.com
+    port: 8443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: ixUOwip12xp0_bjhxFpaB6dDSgH4VpxV8XOjzY3OyF8
+      short-id: 5024d5cde83d2356
+    servername: krr.storage-f4a1.com
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: 'LTE Россия #4 · ×0.1'
+    type: vless
+    server: 91.185.83.95
+    port: 443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: AwIcnyMwLivH2N-GBVdkRD1YWP3nsNCvIf-UPQtnpGA
+      short-id: 565330e9ddd002c3
+    servername: st1.storage-f4a1.com
+    tls: true
+    udp: true
+    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: Белый список 33b 2
+    type: vless
+    server: 158.160.144.108
+    port: 7443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
+  - name: Швейцария (Gemini) 2
+    type: vless
+    server: si-n1.gsupport.support
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8
+      short-id: 8718c58d3d51db59
+    servername: si3.wolffast.net
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: США 5
+    type: vless
+    server: us-n1.wolffast.net
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: us2.greenzone12.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: США 6
+    type: vless
+    server: us-n1.wolffast.net
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: us1.greenzone12.com
+    tls: true
+    udp: true
+    uuid: aa54d9f0-35aa-430a-a64d-d406022a9b8c
+  - name: США 7
+    type: vless
+    server: us-n1.wolffast.net
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: us3.greenzone12.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: США 8
+    type: vless
+    server: us-n1.wolffast.net
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg
+      short-id: 8718c58d3d51db59
+    servername: us1.promocodiums.com
+    tls: true
+    udp: true
+    uuid: 958e4608-6994-44df-975f-221ad2d0b132
+  - name: Казахстан 2
+    type: vless
+    server: kz2.menzyla.ru
+    port: 1443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: p618kL7bIb6wfK2K2X_rQxJAKXT2IsIcxAZPvlkvKlA
+      short-id: f3
+    servername: api.filezix.ru
+    tls: true
+    udp: true
+    uuid: 05445bc7-e8ec-4891-a7aa-7b3703f92c8e
   - name: США 2 2
     type: vless
     server: 45.58.120.43
@@ -1466,7 +2376,7 @@ proxies:
         hMaxRequestTimes: 0
         hMaxReusableSecs: 1800-3000
         maxConnections: 2
-  - name: Япония
+  - name: Япония 2
     type: vless
     server: jp.gsupport.support
     port: 443
@@ -1480,35 +2390,7 @@ proxies:
     tls: true
     udp: true
     uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Основной — Австралия
-    type: vless
-    server: portal.leadsales.org
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: fpXAZiVUK7k4WglkCfbGgJsHkR358nIDFfRb6IZc_GA
-      short-id: c6bd799cb74fc3f4
-    servername: portal.leadsales.org
-    tls: true
-    udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
-  - name: Основной — Казахстан
-    type: vless
-    server: status.leadns.org
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: JjND7VXTj9UlrffDST7qsdAMgEZQs7xep6RRYTPOgyQ
-      short-id: 4e0924750cbe9ee8
-    servername: status.leadns.org
-    tls: true
-    udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
-  - name: Белый список 33a
+  - name: Белый список 33a 2
     type: vless
     server: 158.160.144.108
     port: 7443
@@ -1522,7 +2404,7 @@ proxies:
     tls: true
     udp: true
     uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
-  - name: Белый список 6b
+  - name: Белый список 6b 2
     type: vless
     server: 188.225.39.10
     port: 8443
@@ -1537,357 +2419,6 @@ proxies:
     tls: true
     udp: true
     uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
-  - name: Россия из-за рубежа
-    type: vless
-    server: 194.87.159.185
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: d3Wr4tJiBTG0ldy0p5qz9Gea40_8aub9Iv1oXNAHCC8
-      short-id: b9771653a69bd375
-    servername: ads.x5.ru
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: Германия 2
-    type: vless
-    server: de.delivery-4f1c.com
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: z_Rn0Vvq1GB39RhN6v7DhdtD-kS0XZa_je0h-no_hWs
-      short-id: 59eee550a1014198
-    servername: de.delivery-4f1c.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: Польша 2
-    type: vless
-    server: pl1.relay-9e0b.com
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: JoIT56dCrKkeYJWSPA6-rllSqlXYKPg1rC2w7D_xogU
-      short-id: 212a8beb0ea4817b
-    servername: pl1.relay-9e0b.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: Нидерланды 2
-    type: vless
-    server: nl.shard-2b7c.com
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: X7y7GGY_pGPtTwr-9k0OKZBuE_n5MVeFkNXou7TQ_DY
-      short-id: 41b42908df0833a6
-    servername: nl.shard-2b7c.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: 'LTE Россия #7 · ×0'
-    type: vless
-    server: 80.93.187.72
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: voquRDCamuGV8Gv3rtdXMmT-jdWSYeS02ElcYMlU3AI
-      short-id: d427447fe32f4c5c
-    servername: cdn127.storage-f4a1.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: Чехия 2
-    type: vless
-    server: czr4.storage-f4a1.com
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: awSXFMuiyWklutN7WsnOrRuZ_VQ7BVSeveLvVpUoVjY
-      short-id: a0cffca602c71c2e
-    servername: czr4.storage-f4a1.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: 'LTE Россия #2 · ×0.5'
-    type: vless
-    server: 46.8.210.157
-    port: 8880
-    network: xhttp
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-    xhttp-opts:
-      mode: auto
-      path: /api/v2/sync
-  - name: 'LTE Россия #6 · ×0.1'
-    type: vless
-    server: 185.86.147.241
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: 1V__35VyFTXeyxkk0_IyLXJxDPv7KeRs44Nr1_SLZ18
-      short-id: 59eee550a1014198
-    servername: cindercore.dev
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: 'LTE Россия #10 · ×0'
-    type: vless
-    server: kepiilm4.edgecdn.pro
-    port: 443
-    client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: h9r60gGHEMPqI6lIChD4ZEq1ggY0POIVMN51gznxKCI
-      short-id: 2c35d0a1dc4c4c7f
-    servername: cdn128.storage-f4a1.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: 'LTE Россия #8 · ×0.5'
-    type: vless
-    server: tochkacdn.top
-    port: 443
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: firefox
-    network: xhttp
-    servername: bioton-trade.ru
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-    xhttp-opts:
-      host: tochkacdn.top
-      mode: packet-up
-      noSSEHeader: true
-      path: /player/collect/cf07858f9f4b/
-      scMaxBufferedPosts: 30
-      scMaxEachPostBytes: '1000000'
-      scMinPostsIntervalMs: 5-20
-      scStreamUpServerSecs: 20-80
-      seqKey: id
-      seqPlacement: query
-      sessionIDKey: auth
-      sessionIDLength: '20'
-      sessionIDPlacement: query
-      sessionIDTable: alphabet
-      sessionKey: auth
-      sessionPlacement: query
-      uplinkDataKey: X-Ver
-      uplinkDataPlacement: body
-      uplinkHTTPMethod: GET
-      xPaddingBytes: 100-1000
-      xPaddingHeader: api_v1
-      xPaddingKey: xss
-      xPaddingMethod: tokenish
-      xPaddingObfsMode: true
-      xPaddingPlacement: query
-  - name: 'LTE Россия #1 · ×0.5 2'
-    type: vless
-    server: 46.8.210.157
-    port: 8881
-    network: xhttp
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-    xhttp-opts:
-      mode: auto
-      path: /api/v2/sync
-  - name: 'LTE Россия #3 · ×0.5'
-    type: vless
-    server: 46.8.210.16
-    port: 8880
-    network: xhttp
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-    xhttp-opts:
-      mode: auto
-      path: /api/v2/sync
-  - name: Португалия 2
-    type: vless
-    server: ptr.storage-f4a1.com
-    port: 6443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: jODUPKAWisqGkSKr55MGC5s-WGDD4hiBppX3PDBWnVU
-      short-id: 05fc28290d3d5d43
-    servername: ptr.storage-f4a1.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: Италия 2
-    type: vless
-    server: 194.87.159.184
-    port: 7443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: kAzx6GNWmGt23WF5vJX59Qki3msisrtWz2yt53iXfRU
-      short-id: cd4c75292ce9cf5f
-    servername: itr.storage-f4a1.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: США 5
-    type: vless
-    server: us1.relay-9e0b.com
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: S6t9-gOX2mxWKNGvGSJ8NxDdlJy78d4gN2-wv2d0hFw
-      short-id: 8319913f2e5f5711
-    servername: us1.relay-9e0b.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: Турция 2
-    type: vless
-    server: trr2.storage-f4a1.com
-    port: 5443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: 9Cvc0oWRlVA0HZ9Uv8gKdBPjFiUcFBazPAsqDoZUgmc
-      short-id: 38b849f18dc32ecb
-    servername: trr2.storage-f4a1.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: 'LTE Россия #5 · ×0.2'
-    type: vless
-    server: 185.134.201.226
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: 1V__35VyFTXeyxkk0_IyLXJxDPv7KeRs44Nr1_SLZ18
-      short-id: 59eee550a1014198
-    servername: voidbytes.dev
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: Индия
-    type: vless
-    server: inr4.storage-f4a1.com
-    port: 5443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: -YC9uE8ICF1ub3QvSuukIy-woZJucpD3PalAgFyuPUY
-      short-id: 8764ccb4834c5053
-    servername: inr4.storage-f4a1.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: ОАЭ 2
-    type: vless
-    server: aer.storage-f4a1.com
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: 0MGC-zWxPBkP1p2pq5Al6O1M7hicmpdAdb_AeOmUL1o
-      short-id: 41a2094624ed725c
-    servername: aer.storage-f4a1.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: США 6
-    type: vless
-    server: us.shard-2b7c.com
-    port: 443
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: grpc
-    network: grpc
-    reality-opts:
-      public-key: S6t9-gOX2mxWKNGvGSJ8NxDdlJy78d4gN2-wv2d0hFw
-      short-id: 8319913f2e5f5711
-    servername: us.shard-2b7c.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: Сингапур
-    type: vless
-    server: sgr.storage-f4a1.com
-    port: 8443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: 5ld1Ffz1h1TuH1UgX0xsUJkJpEI9YSyi3NnVfS2Yv1o
-      short-id: deadf212268a0560
-    servername: sgr.storage-f4a1.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: Корея
-    type: vless
-    server: krr.storage-f4a1.com
-    port: 8443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: ixUOwip12xp0_bjhxFpaB6dDSgH4VpxV8XOjzY3OyF8
-      short-id: 5024d5cde83d2356
-    servername: krr.storage-f4a1.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: 'LTE Россия #4 · ×0.1'
-    type: vless
-    server: 91.185.83.95
-    port: 443
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: grpc
-    network: grpc
-    reality-opts:
-      public-key: AwIcnyMwLivH2N-GBVdkRD1YWP3nsNCvIf-UPQtnpGA
-      short-id: 565330e9ddd002c3
-    servername: st1.storage-f4a1.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: 'LTE Россия #2 · ×0.5 2'
-    type: vless
-    server: 46.8.210.157
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: BKLsWEbA6ggKsUB8PA3As5DbE512Ik0ewlg7Rfvh9ng
-      short-id: 4bd20811cc0e5573
-    servername: cdn124.storage-f4a1.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
   - name: Белый список 21b
     type: vless
     server: 5.188.114.226
@@ -1999,163 +2530,6 @@ proxies:
     tls: true
     udp: true
     uuid: 2ef168f7-77f7-4cb7-9b4e-fa777b4c5d6a
-  - name: Эстония 3
-    type: vless
-    server: sweden2.banovano.space
-    port: 8443
-    client-fingerprint: firefox
-    network: xhttp
-    reality-opts:
-      public-key: CkyAD7zQ0SndkQ4tXkYBEEhetiAwssk3eXWJKQ2ZnkU
-      short-id: 84dc7973
-    servername: sweden2.banovano.space
-    tls: true
-    udp: true
-    uuid: b6bf3ab7-00ae-40d9-9eeb-9e4bfdafb63b
-    xhttp-opts:
-      mode: auto
-  - name: Швеция 2
-    type: vless
-    server: sweden2.banovano.space
-    port: 2053
-    client-fingerprint: firefox
-    network: grpc
-    reality-opts:
-      public-key: 4qCmUMt8-QSjV5P960vZuDcqG_yeajQlsZElXeCJQgI
-      short-id: c8
-    servername: sweden2.banovano.space
-    tls: true
-    udp: true
-    uuid: 22096b73-2638-467d-bc4d-452e832dda5b
-  - name: Эстония 4
-    type: vless
-    server: sweden2.banovano.space
-    port: 8443
-    client-fingerprint: firefox
-    network: xhttp
-    reality-opts:
-      public-key: CkyAD7zQ0SndkQ4tXkYBEEhetiAwssk3eXWJKQ2ZnkU
-      short-id: 84dc7973
-    servername: sweden2.banovano.space
-    tls: true
-    udp: true
-    uuid: b6bf3ab7-00ae-40d9-9eeb-9e4bfdafb63b
-    xhttp-opts:
-      mode: auto
-      path: /
-  - name: Польша 3
-    type: vless
-    server: poland3.banovano.space
-    port: 9443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: SqmP5dBWuifwFDus3lGcmmukfBCnteYmne45RhxLaHQ
-      short-id: f9
-    servername: poland3.banovano.space
-    tls: true
-    udp: true
-    uuid: 29f2c925-b79d-4697-8ca5-189473bf40c6
-  - name: LTE proxy-23
-    type: vless
-    server: 147.45.98.78
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: C8jwxMahtF-BpgtauR6I6dVXCc0X8VM9nbFxDQ3LzF0
-      short-id: b4
-    servername: www.gosuslugi.ru
-    tls: true
-    udp: true
-    uuid: 3b51157f-fa41-4092-b378-376b0e2d3edb
-  - name: 'LTE Россия #8 · ×0.5 2'
-    type: vless
-    server: tochkacdn.top
-    port: 443
-    alpn:
-      - http/1.1
-    client-fingerprint: firefox
-    network: ws
-    servername: region.game
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-    ws-opts:
-      headers:
-        Host: tochkacdn.top
-      path: /player/collect/cf07858f9f4b/
-  - name: 'Германия #2'
-    type: vless
-    server: germany4.banovano.space
-    port: 8443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: rn84_Fl8vlwn6KtSCiqfO2q9e9rJ8-v7vS8ZjmZ5CkQ
-      short-id: '46'
-    servername: germany4.banovano.space
-    tls: true
-    udp: true
-    uuid: b52b781d-2074-4951-a164-ff6e2cf5d1ce
-  - name: 'LTE Россия #3 · ×0.5 2'
-    type: vless
-    server: 46.8.210.16
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: u_4vjHIer-fPAp3uoX-4mxXK310bdV0yJqqtPfOSjlM
-      short-id: d02adf5348bcf41c
-    servername: cdn125.storage-f4a1.com
-    tls: true
-    udp: true
-    uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
-  - name: Германия 2 2
-    type: vless
-    server: germany4.banovano.space
-    port: 2053
-    client-fingerprint: firefox
-    network: grpc
-    reality-opts:
-      public-key: ZtchNXQkLsyHgv2G4EDUH4AbEYvTSi3xi4kfIAPb3X0
-      short-id: da
-    servername: germany4.banovano.space
-    tls: true
-    udp: true
-    uuid: 1039b1ee-565a-4621-8ec9-d4ef62b911e4
-  - name: США 7
-    type: vless
-    server: poland3.banovano.space
-    port: 8443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: wmWFF6Ng3M0Op4YB2ZmoKMXhrPoHPQt2oUvQmBCO4G4
-      short-id: 5855a8
-    servername: poland3.banovano.space
-    tls: true
-    udp: true
-    uuid: 497922d3-aa63-4f45-837e-90e5a16622d6
-  - name: Великобритания
-    type: vless
-    server: en-n1.gsupport.support
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8
-      short-id: 8718c58d3d51db59
-    servername: en1.freehiliters.com
-    tls: true
-    udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
   - name: Польша 4
     type: vless
     server: pl-o1.gsupport.support
@@ -2198,66 +2572,7 @@ proxies:
     tls: true
     udp: true
     uuid: d486ec4b-b3e1-4922-bcfe-b0c49725f702
-  - name: Нидерланды 3
-    type: vless
-    server: netherlands3.banovano.space
-    port: 33517
-    client-fingerprint: firefox
-    network: xhttp
-    reality-opts:
-      public-key: baHq6sp0MwdJZbXy6AQGHi6szdmUzx6Xk5RRiTQ1XUw
-      short-id: 6f
-    servername: api15.yandex-cdn-mirror.ru
-    tls: true
-    udp: true
-    uuid: 09ba9bec-654b-462b-a4bc-c909fb323e2d
-    xhttp-opts:
-      mode: auto
-      path: /
   - name: Нидерланды 4
-    type: vless
-    server: netherlands3.banovano.space
-    port: 33517
-    client-fingerprint: firefox
-    network: xhttp
-    reality-opts:
-      public-key: baHq6sp0MwdJZbXy6AQGHi6szdmUzx6Xk5RRiTQ1XUw
-      short-id: 6f
-    servername: api15.yandex-cdn-mirror.ru
-    tls: true
-    udp: true
-    uuid: 09ba9bec-654b-462b-a4bc-c909fb323e2d
-    xhttp-opts:
-      mode: auto
-  - name: 'Автовыбор: Основные'
-    type: vless
-    server: shop.gta-trade.com
-    port: 443
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: QUw2xlkQCF1rL40sfA2kIM_AR5ojxJdnZEwEiJNBKTw
-      short-id: 44d44b3168f6c7d8
-    servername: shop.gta-trade.com
-    tls: true
-    udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
-  - name: proxy
-    type: vless
-    server: 95.133.247.20
-    port: 8443
-    client-fingerprint: edge
-    flow: xtls-rprx-vision
-    network: tcp
-    reality-opts:
-      public-key: dJqaQL_kSl2DFR7Dx3igZXhPuw1uW9d7XejtyYSvkGg
-      short-id: aaa2ba7d45c12957
-    servername: fr.atlanta-api.com
-    tls: true
-    udp: true
-    uuid: 3cb462d6-ba85-49f2-bb80-0899a5e0391b
-  - name: Нидерланды 5
     type: vless
     server: menzyla.ru
     port: 443
@@ -2270,7 +2585,7 @@ proxies:
     tls: true
     udp: true
     uuid: 9b08b5d6-4d93-4ad0-81d5-570780cf2a65
-  - name: Италия 3
+  - name: Италия 4
     type: vless
     server: 31.58.94.14
     port: 443
@@ -2284,32 +2599,7 @@ proxies:
     tls: true
     udp: true
     uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Польша 1 2
-    type: vless
-    server: 201.34.136.236
-    port: 443
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: grpc
-    network: grpc
-    reality-opts:
-      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
-      short-id: 16ee3a5f0387c553
-    servername: max.ru
-    tls: true
-    udp: true
-    uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: 🇷🇺 bridge-russia
-    type: vless
-    server: 66.90.92.93
-    port: 443
-    client-fingerprint: firefox
-    network: tcp
-    servername: slopworks.co.uk
-    tls: true
-    udp: true
-    uuid: 3cb462d6-ba85-49f2-bb80-0899a5e0391b
-  - name: Австрия (Gemini) 2
+  - name: Австрия (Gemini) 3
     type: vless
     server: 50.7.36.5
     port: 443
@@ -2323,70 +2613,3 @@ proxies:
     tls: true
     udp: true
     uuid: 958e4608-6994-44df-975f-221ad2d0b132
-  - name: Австрия 2
-    type: trojan
-    server: 66.90.106.230
-    port: 1443
-    alpn:
-      - h2
-      - http/1.1
-    password: 8_GsQnh-tVxjM7wLUz--Z4QXuWRwwh7N
-    skip-cert-verify: true
-    sni: au1.magazinnarubeva.ru
-    udp: true
-  - name: Латвия 2
-    type: vless
-    server: finland3.banovano.space
-    port: 2053
-    client-fingerprint: firefox
-    network: grpc
-    reality-opts:
-      public-key: hMUi5nNc3mmdeNvyINFdtTMWIj1ocqx_802hqY_suDc
-      short-id: 02ba375e507904
-    servername: finland3.banovano.space
-    tls: true
-    udp: true
-    uuid: 52d0ae8c-31a9-44e9-877c-3d41d85fa246
-  - name: Финляндия 2
-    type: vless
-    server: finland3.banovano.space
-    port: 8443
-    client-fingerprint: firefox
-    network: xhttp
-    reality-opts:
-      public-key: 2VlrtDpnPd8YgeOtg-E0crPcXHoqkUIJIBkXYMdLN3k
-      short-id: 7c5843fc969ed9
-    servername: finland3.banovano.space
-    tls: true
-    udp: true
-    uuid: f766d72b-1d8d-4cb1-bb1e-235e33db8cd0
-    xhttp-opts:
-      mode: auto
-  - name: Финляндия (резерв)
-    type: vless
-    server: finland2.banovano.space
-    port: 443
-    client-fingerprint: firefox
-    network: grpc
-    servername: finland2.banovano.space
-    tls: true
-    udp: true
-    uuid: 4453fea4-65d0-4724-8ecc-73de39bcc641
-  - name: 'При ограничениях #5'
-    type: vless
-    server: ru-cdn-2.leadmedia.space
-    port: 443
-    client-fingerprint: chrome
-    network: xhttp
-    tls: true
-    udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
-  - name: 'При ограничениях #6'
-    type: vless
-    server: assets.gta-store.ru
-    port: 443
-    client-fingerprint: chrome
-    network: xhttp
-    tls: true
-    udp: true
-    uuid: 562916d8-1dc6-4c55-9949-a257254892ca
