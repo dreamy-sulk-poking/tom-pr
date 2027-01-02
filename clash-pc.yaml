@@ -115,6 +115,23 @@ proxy-groups:
       - 'LTE Россия #7 · ×0.1'
       - 'LTE Россия #8 · ×0.1'
       - Россия из-за рубежа
+      - Белый список 10a
+      - Белый список 12b
+      - Белый список 12a
+      - Белый список 26b
+      - Белый список 11a
+      - Белый список 26a
+      - Белый список 9a
+      - Белый список 34b
+      - Белый список 34a
+      - Белый список 30a
+      - Белый список 25b
+      - Белый список 25a
+      - Белый список 32a
+      - Белый список 32b
+      - Белый список 30b
+      - Белый список 1b
+      - Белый список 1a
 rule-providers:
   private-domains:
     type: http
@@ -623,3 +640,251 @@ proxies:
     tls: true
     udp: true
     uuid: b53a7bc1-542a-4a24-9381-94e83554abe1
+  - name: Белый список 10a
+    type: vless
+    server: 185.86.145.21
+    port: 443
+    alpn:
+      - http/1.1
+    client-fingerprint: firefox
+    network: ws
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+    ws-opts:
+      headers:
+        Host: 185.86.145.21
+      path: /player/metrics/43a67f87b8a4/
+  - name: Белый список 12b
+    type: vless
+    server: 185.86.145.45
+    port: 8451
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: -hLo-wvc-RbzABTF42tTBfNCTqdNr-XIpRn7T4TeDE8
+      short-id: 89e14242393ec949
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 12a
+    type: vless
+    server: 185.86.145.45
+    port: 8451
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: -hLo-wvc-RbzABTF42tTBfNCTqdNr-XIpRn7T4TeDE8
+      short-id: 89e14242393ec949
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 26b
+    type: vless
+    server: 87.228.32.11
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 11a
+    type: vless
+    server: border.start.re-all.app
+    port: 443
+    alpn:
+      - http/1.1
+    client-fingerprint: safari
+    network: ws
+    servername: border.start.re-all.app
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+    ws-opts:
+      headers:
+        Host: border.start.re-all.app
+      path: /gateway/v1/ws/9243c817f6b00ff317c1146482c2fba5
+  - name: Белый список 26a
+    type: vless
+    server: 87.228.32.11
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 9a
+    type: vless
+    server: 178.170.197.43
+    port: 443
+    alpn:
+      - http/1.1
+    client-fingerprint: firefox
+    network: ws
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+    ws-opts:
+      headers:
+        Host: 178.170.197.43
+      path: /service/metrics/897f7fcb8e12/
+  - name: Белый список 34b
+    type: vless
+    server: 81.163.22.105
+    port: 7443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 34a
+    type: vless
+    server: 81.163.22.105
+    port: 7443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 30a
+    type: vless
+    server: 168.113.141.114
+    port: 8443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 25b
+    type: vless
+    server: 81.163.22.105
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 25a
+    type: vless
+    server: 81.163.22.105
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 32a
+    type: vless
+    server: 51.250.119.97
+    port: 8443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 32b
+    type: vless
+    server: 51.250.119.97
+    port: 8443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 30b
+    type: vless
+    server: 168.113.141.114
+    port: 8443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: JxwG7rAbNCd_C82p9K69AZDWh51fri2nm3wLHHrfyiw
+      short-id: 7755e972daf8eec8
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 1b
+    type: vless
+    server: 194.55.239.34
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: max.ru
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
+  - name: Белый список 1a
+    type: vless
+    server: 194.55.239.34
+    port: 8443
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: grpc
+    network: grpc
+    reality-opts:
+      public-key: WV58fGQd270mAtuAYhep9LXoVKTI0kiF4rCRaXAumWc
+      short-id: 16ee3a5f0387c553
+    servername: i0.photo.2gis.com
+    tls: true
+    udp: true
+    uuid: e384e5e8-a2bc-4042-a157-635b86d6b90f
